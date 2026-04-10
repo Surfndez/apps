@@ -78,7 +78,7 @@
     "concurrently": "^7.2.2",
     "devtron": "^1.4.0",
     "dnslink-cloudflare": "^3.0.0",
-    "electron": "^12.2.3",
+    "electron": "^39.8.5",
     "electron-builder": "22.14.13",
     "electron-builder-notarize": "^1.2.0",
     "i18next-scanner": "^3.3.0",
@@ -87,7 +87,7 @@
     "react-is": "^18.2.0",
     "source-map-explorer": "^2.5.2",
     "styled-components": "^5.3.5",
-    "webpack": "^5.73.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.10.0"
   },
   "resolutions": {
