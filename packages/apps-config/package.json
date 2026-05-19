@@ -45,7 +45,7 @@
     "@unique-nft/unique-mainnet-types": "0.6.1",
     "@zeitgeistpm/type-defs": "0.6.0",
     "@zeroio/type-definitions": "0.0.14",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "moonbeam-types-bundle": "2.0.7",
     "pontem-types-bundle": "1.0.15",
     "rxjs": "^7.5.5"
